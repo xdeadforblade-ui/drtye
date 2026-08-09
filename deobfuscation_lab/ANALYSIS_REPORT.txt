@@ -1,0 +1,27 @@
+======================================================================
+LURAPH V14 DEOBFUSCATOR ANALYSIS REPORT
+======================================================================
+
+
+=== VM ARCHITECTURE ===
+
+
+=== DEOBFUSCATION RECOMMENDATIONS ===
+
+[1] Dynamic Execution Hooking:
+    - Modify Lua interpreter to hook into VM functions
+    - Capture instruction arrays (e, u, Y, L, H) during execution
+    - Extract constants and function prototypes
+
+[2] Pattern-Based Opcode Mapping:
+    - Analyze the binary decision tree to map opcodes
+    - Cross-reference with Lua 5.1 standard opcodes
+
+[3] Bytecode Reconstruction:
+    - Convert SoA format back to standard Lua format
+    - Build proper function prototypes
+    - Generate .luac file (Lua bytecode)
+
+[4] Decompilation:
+    - Use Unluac or similar tool to decompile .luac
+    - Reconstruct approximate source code
